@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Topic Saver</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>Topic Saver</h1>
+      <p class="hint">Open a The Philosophy Forum topic, then view a result or filter it locally.</p>
+
+      <section class="section">
+        <h2>Whole Topic</h2>
+        <div class="actions">
+          <button type="button" data-action="result-topic">Result</button>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Exchange Filter</h2>
+        <div class="user-toolbar">
+          <button type="button" data-action="refresh-users">Refresh Users</button>
+          <button type="button" data-action="select-all-users">Select All</button>
+          <button type="button" data-action="clear-users">Clear Users</button>
+        </div>
+
+        <div id="user-list" class="user-list" aria-live="polite">
+          <p class="user-empty">Scanning users...</p>
+        </div>
+
+        <p class="field-hint">Shows selected authors when they reply to, quote, or @mention selected users.</p>
+
+        <div class="actions">
+          <button type="button" data-action="show-filter">Show Filter</button>
+          <button type="button" data-action="result-filtered">Result</button>
+          <button type="button" data-action="clear-filter">Clear View</button>
+        </div>
+      </section>
+
+      <p id="status" class="status" role="status">Ready.</p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

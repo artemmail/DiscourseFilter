@@ -1,0 +1,170 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 360px;
+  background: Canvas;
+  color: CanvasText;
+}
+
+main {
+  padding: 14px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.hint {
+  margin: 0 0 12px;
+  color: color-mix(in srgb, CanvasText 68%, transparent);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.section {
+  padding: 12px 0;
+  border-top: 1px solid color-mix(in srgb, CanvasText 12%, transparent);
+}
+
+.section:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+.field-hint {
+  margin: 8px 0 10px;
+  color: color-mix(in srgb, CanvasText 62%, transparent);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.user-toolbar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.user-toolbar button {
+  min-height: 30px;
+  font-size: 12px;
+}
+
+.user-list {
+  display: grid;
+  gap: 4px;
+  max-height: 180px;
+  overflow: auto;
+  padding: 6px;
+  border: 1px solid color-mix(in srgb, CanvasText 14%, transparent);
+  border-radius: 6px;
+  background: color-mix(in srgb, Canvas 94%, CanvasText 6%);
+}
+
+.user-option {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 7px;
+  min-height: 28px;
+  padding: 3px 5px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.user-option:hover {
+  background: color-mix(in srgb, CanvasText 8%, transparent);
+}
+
+.user-option input {
+  margin: 0;
+}
+
+.user-main {
+  min-width: 0;
+}
+
+.user-name,
+.user-display {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.user-name {
+  color: CanvasText;
+}
+
+.user-display,
+.user-count,
+.user-empty {
+  color: color-mix(in srgb, CanvasText 62%, transparent);
+  font-size: 12px;
+}
+
+.user-empty {
+  margin: 0;
+  padding: 8px;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.actions button:only-child {
+  grid-column: 1 / -1;
+}
+
+button {
+  min-height: 36px;
+  border: 1px solid color-mix(in srgb, CanvasText 18%, transparent);
+  border-radius: 6px;
+  background: ButtonFace;
+  color: ButtonText;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+}
+
+button:hover:not(:disabled) {
+  border-color: color-mix(in srgb, CanvasText 36%, transparent);
+}
+
+button:disabled {
+  cursor: progress;
+  opacity: 0.65;
+}
+
+input:disabled {
+  cursor: progress;
+  opacity: 0.65;
+}
+
+.status {
+  margin: 0;
+  padding-top: 10px;
+  border-top: 1px solid color-mix(in srgb, CanvasText 12%, transparent);
+  min-height: 18px;
+  color: color-mix(in srgb, CanvasText 72%, transparent);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.status.error {
+  color: #b42318;
+}
